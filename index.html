@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Course Catalog — Demo</title>
+  <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Course Catalog</h1>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#catalog">Catalog</a></li>
+          <li><a href="#signup">Register</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="main">
+    <!-- Controls -->
+    <section class="controls" aria-labelledby="controls-heading">
+      <h2 id="controls-heading" class="sr-only">Catalog controls</h2>
+
+      <div class="control-row">
+        <div class="control search-control">
+          <label for="search" class="label">Search</label>
+          <div class="search-inline">
+            <input id="search" type="search" placeholder="Search title or instructor" aria-label="Search courses">
+            <button id="searchBtn" class="btn btn-ghost" type="button">Search</button>
+          </div>
+        </div>
+
+        <div class="control">
+          <label for="categoryFilter" class="label">Category</label>
+          <select id="categoryFilter" aria-label="Filter by category">
+            <option value="all">All categories</option>
+          </select>
+        </div>
+
+        <div class="control">
+          <label for="minRating" class="label">Min rating</label>
+          <select id="minRating" aria-label="Minimum rating">
+            <option value="0">Any</option>
+            <option value="4">4.0+</option>
+            <option value="4.5">4.5+</option>
+            <option value="4.7">4.7+</option>
+          </select>
+        </div>
+
+        <div class="control">
+          <label for="sortBy" class="label">Sort</label>
+          <select id="sortBy" aria-label="Sort courses">
+            <option value="title:asc">Title A→Z</option>
+            <option value="rating:desc">Rating high→low</option>
+            <option value="price:asc">Price low→high</option>
+            <option value="duration:asc">Duration short→long</option>
+            <option value="enrolled:desc">Enrolled high→low</option>
+          </select>
+        </div>
+
+        <div class="control">
+          <label for="pageSize" class="label">Per page</label>
+          <select id="pageSize" aria-label="Page size">
+            <option>6</option>
+            <option>12</option>
+            <option>24</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <!-- Status / loading / error -->
+    <div id="status" aria-live="polite" class="status"></div>
+
+    <!-- Course list -->
+    <section id="catalog" aria-label="Course catalog" class="catalog grid" ></section>
+
+    <!-- Pagination -->
+    <nav id="pagination" class="pagination" aria-label="Pagination"></nav>
+
+    <!-- Sign-up section -->
+    <section id="signup" class="signup-section" aria-labelledby="signup-heading">
+      <h2 id="signup-heading">Register for a course</h2>
+      <form id="signupForm" class="signup-form" novalidate>
+        <div class="form-row">
+          <label for="fullName">Full name <span aria-hidden="true">*</span></label>
+          <input id="fullName" name="fullName" required aria-describedby="nameHelp">
+          <div id="nameHelp" class="input-help"></div>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email <span aria-hidden="true">*</span></label>
+          <input id="email" name="email" type="email" required aria-describedby="emailHelp">
+          <div id="emailHelp" class="input-help"></div>
+        </div>
+
+        <div class="form-row">
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" inputmode="numeric" pattern="[0-9]*" aria-describedby="phoneHelp">
+          <div id="phoneHelp" class="input-help"></div>
+        </div>
+
+        <div class="form-row">
+          <label for="selectedCourse">Course <span aria-hidden="true">*</span></label>
+          <select id="selectedCourse" name="selectedCourse" required aria-describedby="courseHelp">
+            <option value="">Choose a course</option>
+          </select>
+          <div id="courseHelp" class="input-help"></div>
+        </div>
+
+        <div class="form-row checkbox agree-row" role="group" aria-labelledby="agree-label">
+          <label id="agree-label" class="agree-label">
+            <input id="agree" name="agree" type="checkbox" aria-describedby="agreeHelp">
+            <span class="agree-text">I agree to the terms</span>
+          </label>
+          <div id="agreeHelp" class="input-help" aria-hidden="true"></div>
+        </div>
+
+        <div class="form-row form-actions">
+          <button id="submitBtn" type="submit" class="btn">Register</button>
+          <button id="exportBtn" type="button" class="btn btn-ghost">Export registrations</button>
+        </div>
+
+        <div id="formStatus" aria-live="polite" class="status"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© Course Catalog Demo</small>
+    </div>
+  </footer>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+[
+  {
+    "courseId": "C101",
+    "title": "Introduction to Web Development",
+    "instructor": "John Doe",
+    "duration": "10 hours",
+    "rating": 4.5,
+    "category": "Web Development",
+    "price": "$50",
+    "enrolled": "2500"
+  },
+  {
+    "courseId": "C102",
+    "title": "Python for Data Science",
+    "instructor": "Jane Smith",
+    "duration": "18 hours",
+    "rating": 4.7,
+    "category": "Data Science",
+    "price": "$75",
+    "enrolled": "4200"
+  },
+  {
+    "courseId": "C103",
+    "title": "Machine Learning Foundations",
+    "instructor": "Dr. Alan Turing",
+    "duration": "22 hours",
+    "rating": 4.6,
+    "category": "Machine Learning",
+    "price": "$99",
+    "enrolled": "3100"
+  },
+  {
+    "courseId": "C104",
+    "title": "UI/UX Design Essentials",
+    "instructor": "Maria Gomez",
+    "duration": "12 hours",
+    "rating": 4.4,
+    "category": "Design",
+    "price": "$45",
+    "enrolled": "1800"
+  },
+  {
+    "courseId": "C105",
+    "title": "Cloud Computing with AWS",
+    "instructor": "Arjun Patel",
+    "duration": "16 hours",
+    "rating": 4.8,
+    "category": "Cloud",
+    "price": "$120",
+    "enrolled": "5400"
+  },
+  {
+    "courseId": "C106",
+    "title": "Introduction to Cybersecurity",
+    "instructor": "Lena Zhao",
+    "duration": "14 hours",
+    "rating": 4.3,
+    "category": "Security",
+    "price": "$60",
+    "enrolled": "2700"
+  }
+]
